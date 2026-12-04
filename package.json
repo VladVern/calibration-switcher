@@ -1,0 +1,36 @@
+{
+    "name": "calibration-switcher",
+    "version": "1.0.0",
+    "description": "Calibration Switcher",
+    "license": "ISC",
+    "author": "VladVern",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "start": "electron .",
+        "build": "electron-builder"
+    },
+    "build": {
+        "appId": "",
+        "productName": "Calibration Switcher",
+        "extraResources": [
+            {
+                "from": "switcher.exe",
+                "to": "../switcher.exe"
+            }
+        ],
+        "win": {
+            "target": "nsis"
+        },
+        "mac": {
+            "target": "dmg"
+        },
+        "linux": {
+            "target": "AppImage"
+        }
+    },
+    "devDependencies": {
+        "electron": "^45.4.1",
+        "electron-builder": "^26.18.0"
+    }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calibration Switcher</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="conf-header">
+            <div class="conf-header-title">
+                <h1>Calibration Switcher</h1>
+            </div>
+
+            <div class="conf-header-line"></div>
+        </header>
+
+        <main class="conf-main">
+            <section class="conf-open-edit">
+                <form id="from">
+                    <label for="minValue">
+                        <p>Minimum value</p>
+                        <input id="minValue" type="text" placeholder="0.50 - 1.00" required value="1.00">
+                    </label>
+                    <label for="maxValue">
+                        <p>Maximum value</p>
+                        <input id="maxValue" type="text" placeholder="1.00 - 2.00" required value="1.95">
+                    </label>
+                    <label for="toggleKey">
+                        <p>Toggle hotkey</p>
+                        <input id="toggleKey" required type="text">
+                    </label>
+                </form>
+            </section>
+
+            <section class="conf-save">
+                <button type="submit" form="from">Save and start</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="./renderer.js"></script>
+</body>
+
+</html>

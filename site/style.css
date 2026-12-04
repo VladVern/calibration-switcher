@@ -1,0 +1,154 @@
+:root {
+    --backgroung-color: #1b1d21;
+    --backgroung-header-color: #16181c;
+    --border-subtle-color: #2c2f36;
+    --background-selected-preset-color: #26272B;
+    --border-selected-preset-color: #45464B;
+
+    --backgroung-button-color: #2b2e33;
+    --backgroung-input: rgb(27, 28, 30);
+    --input-border-control: #3a3e47;
+    --input-placeholder-color: #6c727a;
+
+    --text-color: #e0e3e7;
+    --text-secondary-color: #989ea6;
+}
+
+*,
+* ::before,
+* ::after {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Open Sans", sans-serif;
+    color: var(--text-color);
+
+}
+
+html {
+    background-color: var(--backgroung-color);
+
+    overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #15171a;
+}
+::-webkit-scrollbar-thumb {
+    background: #383b40;
+    border-radius: 10px;
+    border: 2px solid #15171a;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #50545b;
+}
+::-webkit-scrollbar-corner {
+    background: #15171a;
+}
+
+
+
+/* Header */
+.conf-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 30px;
+
+    height: 85px;
+
+    background-color: var(--backgroung-header-color);
+
+    position: relative;
+}
+
+/* Title */
+.conf-header-title {
+    text-align: center;
+}
+
+.conf-header-title h1 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* line */
+.conf-header-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    height: 2px;
+
+    background-color: var(--border-subtle-color);
+}
+
+
+
+/* Main */
+/* Edit */
+.conf-open-edit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conf-open-edit form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.conf-open-edit label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+
+    margin-top: 10px;
+}
+
+.conf-open-edit input {
+    width: 130px;
+
+    background: none;
+
+    border: none;
+    border-bottom: 2px solid var(--input-border-control);
+    outline: none;
+
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Save */
+.conf-save {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 20px;
+}
+
+.conf-save button {
+    background: none;
+
+    padding: 5px;
+
+    border: 1px solid rgb(7, 172, 7);
+    border-radius: 10px;
+
+    color: rgb(7, 172, 7);
+
+    cursor: pointer;
+}
